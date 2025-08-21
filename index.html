@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Ulat ng Pag-ibig: Move On Commandments</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .commandments-grid {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+        
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #ff6b6b, #ffa500);
+        }
+        
+        .number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #3498db;
+            margin-bottom: 10px;
+        }
+        
+        .title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        .description {
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        
+        .voice-btn {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+        
+        .voice-btn:hover {
+            background: #2980b9;
+        }
+        
+        .summary {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .summary:hover {
+            transform: translateY(-3px);
+        }
+        
+        .summary h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+        
+        .summary p {
+            line-height: 1.8;
+            color: #555;
+            font-size: 1.1em;
+        }
+        
+        @media (max-width: 600px) {
+            .commandments-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>10 Ulat ng Pag-ibig: Move On Commandments</h1>
+        
+        <div class="commandments-grid">
+            <!-- Commandment 1 -->
+            <div class="card" onclick="speakText('1')">
+                <div class="number">1</div>
+                <div class="title">Pagkatapos ng Total Thyroidectomy</div>
+                <div class="description">
+                    Matuto kang iwan ang monogamiya at bigamiya sa iyong ex. Focus nalang sa poligamiya—mas marami, mas masaya!
+                </div>
+                <button class="voice-btn">Tinigan</button>
+            </div>
+            
+            <!-- Commandment 2 -->
+            <div class="card" onclick="speakText('2')">
+                <div class="number">2</div>
+                <div class="title">Kung ayaw niya may iba</div>
+                <div class="description">
+                    Iwan siya hanap ka na lang ng iba. Hindi mo na kailangan pa sila.
+                </div>
+                <button class="voice-btn">Tinigan</button>
+            </div>
+            
+            <!-- Commandment 3 -->
+            <div class="card" onclick="speakText('3')">
+                <div class="number">3</div>
+                <div class="title">No Contact Rule</div>
+                <div class="description">
+                    Magkaroon ka ng No Contact Rule kay ex para kapag hindi makamove on sayo, huwag na balikan kung may third party na tayo.
+                </div>
+                <button class="voice-btn">Tinigan</button>
+            </div>
+            
+            <!-- Commandment 4 -->
+            <div class="card" onclick="speakText('4')">
+                <div class="number">4</div>
+                <div class="title">Iwasan Balikkan</div>
+                <div class="description">
+                    Huwag balikan ang ex kapag may third party siya. Gawin nating tanga habambuhay!
+                </div>
+                <button class="voice-btn">Tinigan</button>
+            </div>
+            
+            <!-- Commandment 5 -->
+            <div class="card" onclick="speakText('5')">
+                <div class="number">5</div>
+                <div class="title">Move On Once</div>
+                <div class="description">
+                    Move on isang beses lang—infinity walang forever. Red flag at green flag sa kabila.
+                </div>
+                <button class="voice-btn">Tinigan</button>
+            </div>
+            
+            <!-- Commandment 6 -->
+            <div class="card" onclick="speakText('6')">
+                <div class="number">6</div>
+                <div class="title">Adultery vs Concubinage</div>
+                <div class="description">
+                    Kapag adultery sila, concubinage na kami. Huwag na mag-alala.
+                </div>
+                <button class="voice-btn">Tinigan</button>
+            </div>
+            
+            <!-- Commandment 7 -->
+            <div class="card" onclick="speakText('7')">
+                <div class="number">7</div>
+                <div class="title">Follow Rules ni Solomon</div>
+                <div class="description">
+                    Sundin ang mga alituntunin ni Solomon: 1,000 kabit hanggang infinity lovers.
+                </div>
+                <button class="voice-btn">Tinigan</button>
+            </div>
+            
+            <!-- Commandment 8 -->
+            <div class="card" onclick="speakText('8')">
+                <div class="number">8</div>
+                <div class="title">Cheating due to Jealousy</div>
+                <div class="description">
+                    Kapag nagcheat siya dahil sa selos, cheat din natin para kalimutan ang ex.
+                </div>
+                <button class="voice-btn">Tinigan</button>
+            </div>
+            
+            <!-- Commandment 9 -->
+            <div class="card" onclick="speakText('9')">
+                <div class="number">9</div>
+                <div class="title">Walang Feelings</div>
+                <div class="description">
+                    Kapag wala na feelings sa ex, move on na. Hindi mo na siya mahal—hanap ka na lang ng bago.
+                </div>
+                <button class="voice-btn">Tinigan</button>
+            </div>
+            
+            <!-- Commandment 10 -->
+            <div class="card" onclick="speakText('10')">
+                <div class="number">10</div>
+                <div class="title">Monogamiya at Bigamiya</div>
+                <div class="description">
+                    Wag balikan ang monogamiya at bigamiya—past is past. Poligamiya marami akong nanay! Atli's sa tulong ng Diyos, walang mawawala. Maraming isda sa dagat, marami pang magmamahal sayo kahit after loss. May mga bagong simula darating basta move on lang, iwan si ex hanap ka na lang ng iba para sa better good.
+                </div>
+                <button class="voice-btn">Tinigan</button>
+            </div>
+        </div>
+        
+        <div class="summary" onclick="speakSummary()">
+            <h2>Summary: Ang Mahalagang Ulat</h2>
+            <p>
+                Ang 10 Commandments na ito ay nagbibigay-daan sa pag-move on mula sa nakaraang relasyon. Pinapakita nito na dapat iwasan ang pagbalik sa mga dating kasintahan lalo na kung may third party o kung hindi na nararamdaman ang pagmamahal. Ang tunay na pag-unlad ay nasa pagtanggap na mayroon kang mas maraming oportunidad sa hinaharap. Sundin ang mga alituntunin ng pag-iisip na "maraming isda sa dagat"—mayroong iba pang tao na magiging mas masaya at mas ligtas para sa iyo. Ang pag-move on ay isang proseso ng pag-ibig sa sarili at paghahanap ng mas mainam na kinabukasan.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Text-to-Speech Functionality
+        function speakText(commandmentNum) {
+            const texts = [
+                "Matuto kang iwan ang monogamiya at bigamiya sa iyong ex. Focus nalang sa poligamiya—mas marami, mas masaya!",
+                "Iwan siya hanap ka na lang ng iba. Hindi mo na kailangan pa sila.",
+                "Magkaroon ka ng No Contact Rule kay ex para kapag hindi makamove on sayo, huwag na balikan kung may third party na tayo.",
+                "Huwag balikan ang ex kapag may third party siya. Gawin nating tanga habambuhay!",
+                "Move on isang beses lang—infinity walang forever. Red flag at green flag sa kabila.",
+                "Kapag adultery sila, concubinage na kami. Huwag na mag-alala.",
+                "Sundin ang mga alituntunin ni Solomon: 1,000 kabit hanggang infinity lovers.",
+                "Kapag nagcheat siya dahil sa selos, cheat din natin para kalimutan ang ex.",
+                "Kapag wala na feelings sa ex, move on na. Hindi mo na siya mahal—hanap ka na lang ng bago.",
+                "Wag balikan ang monogamiya at bigamiya—past is past. Poligamiya marami akong nanay! Atli's sa tulong ng Diyos, walang mawawala. Maraming isda sa dagat, marami pang magmamahal sayo kahit after loss. May mga bagong simula darating basta move on lang, iwan si ex hanap ka na lang ng iba para sa better good."
+            ];
+            
+            // Check if browser supports speechSynthesis
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(texts[commandmentNum - 1]);
+                utterance.lang = 'tl-PH'; // Tagalog language setting
+                utterance.rate = 0.9; // Slightly slower rate for clarity
+                utterance.pitch = 1;
+                
+                // Try to set voice to a Tagalog-accented voice if available
+                const voices = speechSynthesis.getVoices();
+                const tagalogVoice = voices.find(voice => 
+                    voice.lang.includes('tl') || voice.name.includes('Filipino')
+                );
+                
+                if (tagalogVoice) {
+                    utterance.voice = tagalogVoice;
+                }
+                
+                speechSynthesis.speak(utterance);
+            } else {
+                alert("Ang iyong browser ay hindi suportado ng text-to-speech feature.");
+            }
+        }
+
+        // New function for speaking the summary
+        function speakSummary() {
+            const summaryText = "Summary: Ang Mahalagang Ulat. Ang 10 Commandments na ito ay nagbibigay-daan sa pag-move on mula sa nakaraang relasyon. Pinapakita nito na dapat iwasan ang pagbalik sa mga dating kasintahan lalo na kung may third party o kung hindi na nararamdaman ang pagmamahal. Ang tunay na pag-unlad ay nasa pagtanggap na mayroon kang mas maraming oportunidad sa hinaharap. Sundin ang mga alituntunin ng pag-iisip na \"maraming isda sa dagat\"—mayroong iba pang tao na magiging mas masaya at mas ligtas para sa iyo. Ang pag-move on ay isang proseso ng pag-ibig sa sarili at paghahanap ng mas mainam na kinabukasan.";
+            
+            // Check if browser supports speechSynthesis
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(summaryText);
+                utterance.lang = 'tl-PH'; // Tagalog language setting
+                utterance.rate = 0.85; // Slower rate for longer text
+                
+                // Try to set voice to a Tagalog-accented voice if available
+                const voices = speechSynthesis.getVoices();
+                const tagalogVoice = voices.find(voice => 
+                    voice.lang.includes('tl') || voice.name.includes('Filipino')
+                );
+                
+                if (tagalogVoice) {
+                    utterance.voice = tagalogVoice;
+                }
+                
+                speechSynthesis.speak(utterance);
+            } else {
+                alert("Ang iyong browser ay hindi suportado ng text-to-speech feature.");
+            }
+        }
+
+        // Initialize voices when loaded
+        window.addEventListener('load', () => {
+            if ('speechSynthesis' in window) {
+                speechSynthesis.onvoiceschanged = () => {
+                    // Voices are now loaded
+                };
+            }
+        });
+    </script>
+</body>
+</html>
